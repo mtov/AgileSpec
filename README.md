@@ -447,9 +447,6 @@ flowchart LR
 Consolidation updates project specs based on their corresponding user
 story specs:
 
-- **`acceptance.md` → `backlog.md`**: Update the story summary if
-  needed. Mark it complete only after consolidation is approved and the
-  Definition of Done is met.
 - **`design.md` → `architecture.md`**: Incorporate relevant
   architectural decisions.
 - **`view.md` → `ui.md`**: Incorporate global UI decisions and conventions
@@ -468,7 +465,6 @@ title: Specification Mapping
 flowchart LR
     subgraph S["User Story Specs"]
         direction TB
-        S0["acceptance.md"]
         S1["design.md"]
         S2["view.md<br/>(optional)"]
         S3["tables.md<br/>(optional)"]
@@ -476,13 +472,11 @@ flowchart LR
 
     subgraph P["Project Specs"]
         direction TB
-        P0["backlog.md"]
         P1["architecture.md"]
         P2["ui.md"]
         P3["database.md"]
     end
 
-    S0 --> P0
     S1 --> P1
     S2 --> P2
     S3 --> P3
@@ -490,8 +484,8 @@ flowchart LR
     classDef story fill:#dbeafe,stroke:#2563eb,color:#1e40af
     classDef project fill:#dcfce7,stroke:#16a34a,color:#166534
 
-    class S0,S1,S2,S3 story
-    class P0,P1,P2,P3 project
+    class S1,S2,S3 story
+    class P1,P2,P3 project
 ```
 
 Consolidation completes the development cycle for a story. The next
@@ -511,7 +505,6 @@ Read, relative to that directory:
 - The relevant implemented source code
 
 Use the following correspondence, skipping absent optional files:
-- acceptance.md to backlog.md: adjust the story summary if needed
 - design.md to architecture.md: incorporate architectural decisions
 - view.md to ui.md: incorporate global UI decisions and conventions
   to preserve across future stories, even when already reflected in
