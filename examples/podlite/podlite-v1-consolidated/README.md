@@ -23,7 +23,7 @@ Story 1 is complete; the remaining stories are planned:
 
 - [acceptance.md](AgileSpec/stories/story1/acceptance.md)
 - [design.md](AgileSpec/stories/story1/design.md)
-- [views.md](AgileSpec/stories/story1/views.md)
+- [view.md](AgileSpec/stories/story1/view.md)
 - [tables.md](AgileSpec/stories/story1/tables.md)
 
 ## Consolidation

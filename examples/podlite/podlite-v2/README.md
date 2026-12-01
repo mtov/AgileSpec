@@ -16,7 +16,7 @@ As a listener, I want to see a podcast's episodes.
 
 - [acceptance.md](AgileSpec/stories/story2/acceptance.md): expected behavior.
 - [design.md](AgileSpec/stories/story2/design.md): implementation decisions.
-- [views.md](AgileSpec/stories/story2/views.md): pages and navigation.
+- [view.md](AgileSpec/stories/story2/view.md): pages and navigation.
 
 No `tables.md` is needed: episodes are read from RSS without database
 changes.

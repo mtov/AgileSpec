@@ -16,7 +16,7 @@ As a listener, I want to unsubscribe from a podcast.
 
 - [acceptance.md](AgileSpec/stories/story4/acceptance.md): expected behavior.
 - [design.md](AgileSpec/stories/story4/design.md): implementation decisions.
-- [views.md](AgileSpec/stories/story4/views.md): unsubscribe controls.
+- [view.md](AgileSpec/stories/story4/view.md): unsubscribe controls.
 
 No `tables.md` is needed: unsubscribing uses the existing
 subscriptions table.

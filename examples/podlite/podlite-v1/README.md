@@ -27,7 +27,7 @@ Inherited from v0; this snapshot precedes consolidation:
   Defines the modules for UI, services, feeds, and storage, with key
   decisions for fetching RSS and saving podcast metadata.
 
-- [views.md](AgileSpec/stories/story1/views.md)
+- [view.md](AgileSpec/stories/story1/view.md)
 
   Defines the subscription form, podcast list, and user feedback.
 

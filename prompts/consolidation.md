@@ -11,7 +11,7 @@ Read, relative to that directory:
 Use the following correspondence, skipping absent optional files:
 - acceptance.md to backlog.md: adjust the story summary if needed
 - design.md to architecture.md: incorporate architectural decisions
-- views.md to ui.md: incorporate global UI decisions and conventions
+- view.md to ui.md: incorporate global UI decisions and conventions
   to preserve across future stories, even when already reflected in
   existing screens or components; avoid screen-specific descriptions
   and duplicated implementation details

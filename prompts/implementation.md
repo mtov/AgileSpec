@@ -4,7 +4,7 @@ Implement story N using the approved specifications in
 AgileSpec/stories/storyN/:
 - acceptance.md
 - design.md
-- views.md (if present)
+- view.md (if present)
 - tables.md (if present)
 
 Read AgileSpec/project/ for project-wide context and constraints,

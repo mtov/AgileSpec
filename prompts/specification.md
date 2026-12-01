@@ -9,7 +9,7 @@ Create AgileSpec/stories/storyN/ with:
 - acceptance.md: functional requirements and acceptance criteria,
   organized into Normal Case and Edge Cases.
 - design.md: implementation decisions.
-- views.md: UI changes, if needed.
+- view.md: UI changes, if needed.
 - tables.md: database changes, if needed.
 
 Keep specifications concise and avoid duplication.

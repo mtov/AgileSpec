@@ -176,7 +176,7 @@ individual user stories. The team selects a story from `backlog.md` for
 implementation.
 
 The developer prepares `acceptance.md` and `design.md`, adding
-`views.md` and `tables.md` when needed. These user story specifications
+`view.md` and `tables.md` when needed. These user story specifications
 guide the story's implementation:
 
 - **`acceptance.md`**: Defines the story's acceptance criteria,
@@ -190,7 +190,7 @@ guide the story's implementation:
   implemented, libraries to be used, and interactions with external
   services.
 
-- **`views.md`**: Describes story-specific screens, layouts, UI
+- **`view.md`**: Describes story-specific screens, layouts, UI
   components, navigation, and interactions. This file is optional when
   the story does not involve UI changes.
 
@@ -203,7 +203,7 @@ flowchart LR
     S["User Story Specs"]
     S --> A["acceptance.md"]
     S --> B["design.md"]
-    S --> C["views.md<br/>(optional)"]
+    S --> C["view.md<br/>(optional)"]
     S --> D["tables.md<br/>(optional)"]
 
     classDef root fill:#dbeafe,stroke:#2563eb,color:#1e40af
@@ -237,7 +237,7 @@ my-project/
       storyN/
         acceptance.md
         design.md
-        views.md (optional)
+        view.md (optional)
         tables.md (optional)
   src/
   tests/
@@ -300,7 +300,7 @@ completion criteria.
 ### Specification
 
 The developer selects a story from `backlog.md` and prepares
-`acceptance.md` and `design.md`, adding `views.md` and `tables.md` when
+`acceptance.md` and `design.md`, adding `view.md` and `tables.md` when
 UI or database changes are involved.
 
 The goal is to provide enough detail for an AI coding agent to implement
@@ -318,7 +318,7 @@ Create AgileSpec/stories/storyN/ with:
 - acceptance.md: functional requirements and acceptance criteria,
   organized into Normal Case and Edge Cases.
 - design.md: implementation decisions.
-- views.md: UI changes, if needed.
+- view.md: UI changes, if needed.
 - tables.md: database changes, if needed.
 
 Keep specifications concise and avoid duplication.
@@ -354,7 +354,7 @@ Implement story N using the approved specifications in
 AgileSpec/stories/storyN/:
 - acceptance.md
 - design.md
-- views.md (if present)
+- view.md (if present)
 - tables.md (if present)
 
 Read AgileSpec/project/ for project-wide context and constraints,
@@ -398,7 +398,7 @@ Verification may involve inspecting the generated code, running
 automated tests, and manually interacting with the application.
 Particular attention should be given to the Normal Case and Edge Cases
 documented in `acceptance.md`, as well as compliance with the approved
-design and, where present, `views.md` and `tables.md`.
+design and, where present, `view.md` and `tables.md`.
 
 If problems are found, the developer provides feedback to the AI agent,
 which revises the implementation. This cycle continues until the story
@@ -452,7 +452,7 @@ story specs:
   Definition of Done is met.
 - **`design.md` → `architecture.md`**: Incorporate relevant
   architectural decisions.
-- **`views.md` → `ui.md`**: Incorporate global UI decisions and conventions
+- **`view.md` → `ui.md`**: Incorporate global UI decisions and conventions
   to preserve across future stories, even when already reflected in
   existing screens or components. Avoid screen-specific descriptions
   and duplicated implementation details.
@@ -470,7 +470,7 @@ flowchart LR
         direction TB
         S0["acceptance.md"]
         S1["design.md"]
-        S2["views.md<br/>(optional)"]
+        S2["view.md<br/>(optional)"]
         S3["tables.md<br/>(optional)"]
     end
 
@@ -513,7 +513,7 @@ Read, relative to that directory:
 Use the following correspondence, skipping absent optional files:
 - acceptance.md to backlog.md: adjust the story summary if needed
 - design.md to architecture.md: incorporate architectural decisions
-- views.md to ui.md: incorporate global UI decisions and conventions
+- view.md to ui.md: incorporate global UI decisions and conventions
   to preserve across future stories, even when already reflected in
   existing screens or components; avoid screen-specific descriptions
   and duplicated implementation details

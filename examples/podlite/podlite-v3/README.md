@@ -16,7 +16,7 @@ As a listener, I want to play, pause, and move through an episode.
 
 - [acceptance.md](AgileSpec/stories/story3/acceptance.md): expected behavior.
 - [design.md](AgileSpec/stories/story3/design.md): implementation decisions.
-- [views.md](AgileSpec/stories/story3/views.md): audio controls and layout.
+- [view.md](AgileSpec/stories/story3/view.md): audio controls and layout.
 
 No `tables.md` is needed: playback does not change the database.
 
