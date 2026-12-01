@@ -10,6 +10,14 @@ to further refinement and evolution.
 [Frequently Asked Questions](faq.md) |
 [PodLite Example](examples/podlite/README.md)
 
+## Technical Report
+
+For a more academic presentation of AgileSpec, including its foundations, workflow, and comparison with existing approaches, see the following technical report:
+
+Marco Tulio Valente. *AgileSpec: Integrating Agile Methods with Spec-Driven Development*. Technical Report, ASERG/DCC/UFMG, January 2027. 
+[pdf](https://homepages.dcc.ufmg.br/~mtov/pub/agilespec-tech-report.pdf)
+
+
 ## Table of Contents
 
 - [Motivation](#motivation)
