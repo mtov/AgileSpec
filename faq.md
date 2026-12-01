@@ -95,7 +95,7 @@ support the generation of a substantial portion of the code by
 AI agents. However, this does not prevent developers from later reviewing, 
 modifying, or improving the generated code.
 
-### 9. How Does AgileSpec Handle Specification Drift?###
+### 9. How does AgileSpec handle specification drift?
 
 Specification drift occurs when specifications become outdated or 
 inconsistent with the actual implementation as the software evolves.
