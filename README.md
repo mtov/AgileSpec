@@ -12,10 +12,11 @@ to further refinement and evolution.
 
 ## Technical Report
 
-For a more academic presentation of AgileSpec, including its foundations, workflow, and comparison with existing approaches, see the following technical report:
+For an academic presentation of AgileSpec and a comparison with existing
+SDD approaches, see:
 
-Marco Tulio Valente. *AgileSpec: Integrating Agile Methods with Spec-Driven Development*. Technical Report, ASERG/DCC/UFMG, January 2027. 
-[pdf](https://homepages.dcc.ufmg.br/~mtov/pub/agilespec-tech-report.pdf)
+> **[AgileSpec: Integrating Agile Methods with Spec-Driven Development (PDF)](https://homepages.dcc.ufmg.br/~mtov/pub/2027-agilespec-tech-report.pdf)**  
+> Marco Tulio Valente. Technical Report, ASERG/DCC/UFMG, January 2027.
 
 
 ## Table of Contents
