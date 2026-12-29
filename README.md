@@ -628,6 +628,8 @@ inception through implementation and consolidation.
   playback), consolidated and approved.
 - [PodLite v4](examples/podlite/podlite-v4/README.md): Story 4
   (unsubscribe), consolidated and approved.
+- [PodLite v5](examples/podlite/podlite-v5/README.md): Story 5
+  (resume playback), consolidated and approved.
 
 ## Frequently Asked Questions
 
