@@ -12,7 +12,7 @@ Stories are listed in priority order.
 
 4. [x] As a listener, I want to unsubscribe from a podcast.
 
-5. [ ] As a listener, I want to resume an episode from my saved
+5. [x] As a listener, I want to resume an episode from my saved
    position.
 
 6. [ ] As a listener, I want to search a podcast's episodes by title.

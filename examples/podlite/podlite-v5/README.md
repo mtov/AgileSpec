@@ -1,8 +1,8 @@
-# PodLite v4
+# PodLite v5
 
 [PodLite](../README.md) | [AgileSpec](../../../README.md)
 
-As a listener, I want to unsubscribe from a podcast.
+As a listener, I want to resume an episode from my saved position.
 
 ## Project Specs
 
@@ -12,39 +12,45 @@ As a listener, I want to unsubscribe from a podcast.
 - [ui.md](AgileSpec/project/ui.md)
 - [database.md](AgileSpec/project/database.md)
 
-## User Story Spec
+## Story 5: Resume Playback
 
-- [acceptance.md](AgileSpec/stories/story4/acceptance.md): expected behavior.
-- [design.md](AgileSpec/stories/story4/design.md): implementation decisions.
-- [view.md](AgileSpec/stories/story4/view.md): unsubscribe controls.
+PodLite saves progress every 10 seconds during playback, on pause and
+after a seek, even while paused. Reopen an episode and press Play to
+continue. Resuming requires a stream that supports seeking.
 
-No `tables.md` is needed: unsubscribing uses the existing
-subscriptions table.
+- [acceptance.md](AgileSpec/stories/story5/acceptance.md) covers normal and edge cases.
+- [design.md](AgileSpec/stories/story5/design.md) explains how the player sends events to Python.
+- [view.md](AgileSpec/stories/story5/view.md) describes the controls and error messages.
+- [tables.md](AgileSpec/stories/story5/tables.md) defines playback storage.
 
 ## Consolidation
 
-Consolidation required no changes to `ui.md`, `architecture.md`, or
-`database.md`: the existing conventions, modules, and schema already
-support unsubscribing. Confirmation follows the global convention for
-destructive actions. Story 4 is marked complete in `backlog.md`.
-
-## Screenshot
-
-<p align="center">
-  <img src="screenshot-v4.png" alt="PodLite unsubscribe confirmation"
-       width="480">
-</p>
+The project specs now describe how each player handles events independently,
+how the timeline restores progress and how SQLite ties progress to a
+subscription. The consolidation was approved and Story 5 is marked
+complete in [the backlog](AgileSpec/project/backlog.md).
 
 ## Run
 
 From the repository root:
 
 ```bash
-cd examples/podlite/podlite-v4
+cd examples/podlite/podlite-v5
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements-dev.txt
-python -m streamlit run app.py --server.port 8504
+python -m streamlit run app.py --server.port 8505
 ```
 
-Run tests with `python -m pytest` from the same directory.
+Each version uses its own local database. On a fresh installation,
+subscribe to a podcast before trying playback.
+
+## Tests
+
+From the same directory, run the Python suite with pytest and the player
+tests with Node.js. The player tests use Node's built-in test runner.
+
+```bash
+python -m pytest
+node --test tests/player.test.mjs
+```

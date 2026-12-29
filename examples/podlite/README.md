@@ -20,6 +20,8 @@ used to implement each story alongside the code generated from them.
   and approved.
 - [podlite-v4](podlite-v4/README.md): unsubscribe, consolidated
   and approved.
+- [podlite-v5](podlite-v5/README.md): resume playback, consolidated
+  and approved.
 
 ## Setup and Run
 
@@ -34,4 +36,4 @@ source .venv/bin/activate
 
 Version v0 contains specifications only; there is no application to run
 yet. To run the application, follow the
-[v4 instructions](podlite-v4/README.md#run).
+[v5 instructions](podlite-v5/README.md#run).
