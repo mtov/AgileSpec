@@ -20,7 +20,8 @@ SDD approaches, see:
 
 ## Slides
 
-You can also view the <a href="https://docs.google.com/presentation/d/e/2PACX-1vQPfk2J1-XgpZkjHyLm7NrWttoffZyZPhaBjXOJcnMLRIzAApU7tq9WJAHSK28j20o7SCWtVFqNfSRU/pub?start=false&loop=false" target="_blank" rel="noopener noreferrer">slides from an introductory presentation on AgileSpec</a>.
+You can also view the
+[slides from an introductory presentation on AgileSpec](https://docs.google.com/presentation/d/1013EI_MgHuEi_Y2K5Bqa2kFjrvl9c2uU2sxFXEH_CIE/edit?usp=sharing).
 
 ## Table of Contents
 
