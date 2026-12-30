@@ -18,6 +18,9 @@ SDD approaches, see:
 > **[AgileSpec: Integrating Agile Methods with Spec-Driven Development (PDF)](https://homepages.dcc.ufmg.br/~mtov/pub/2027-agilespec-tech-report.pdf)**  
 > Marco Tulio Valente. Technical Report, ASERG/DCC/UFMG, January 2027.
 
+## Slides
+
+You can also view the [slides from a presentation on AgileSpec](https://docs.google.com/presentation/d/1013EI_MgHuEi_Y2K5Bqa2kFjrvl9c2uU2sxFXEH_CIE/edit?usp=sharing).
 
 ## Table of Contents
 
